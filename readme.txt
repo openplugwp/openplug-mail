@@ -4,7 +4,7 @@ Tags: smtp, email log, wp mail
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -63,6 +63,9 @@ None, until you choose them. Your email leaves through the server you write in t
 * Your chat, if you ask to be told there when email stops and when it works again. It receives the name of the site, what is wrong and a link, never who a message was for nor what it said. Slack: [terms](https://slack.com/terms-of-service), [privacy](https://slack.com/trust/privacy/privacy-policy). Discord: [terms](https://discord.com/terms), [privacy](https://discord.com/privacy). Telegram (api.telegram.org): [terms](https://telegram.org/tos), [privacy](https://telegram.org/privacy). Or an address of yours.
 
 == Changelog ==
+
+= 1.1.0 =
+* From openplugwp.com: new versions show in Dashboard, Updates, and install with a click. Each one is signed, and one that is not ours is refused.
 
 = 1.0.1 =
 * Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.

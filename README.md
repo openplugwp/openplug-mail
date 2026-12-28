@@ -55,6 +55,7 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 - It contacts only the mail servers you enter, Microsoft if you sign in with it, the DNS when you set it up or check your domain, and your chat if you turn that on. The message to the chat has the name of the site, what is wrong and a link: never who a message was for, nor what it said.
 - In a network, only who runs the network can change the server and read the log.
 - Deleting the plugin removes all of this, and WordPress sends email as it did before.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 

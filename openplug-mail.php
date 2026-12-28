@@ -2,14 +2,14 @@
 /**
  * Plugin Name:       OPMail
  * Description:       Sends WordPress email through your own mail server, with a test tool and a log.
- * Version:           1.0.1
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       openplug-mail
- * Update URI:        false
+ * Update URI:        https://openplugwp.com/plugins/openplug-mail/
  *
  * @package OpenPlug\Mail
  */
@@ -18,7 +18,7 @@ namespace OpenPlug\Mail;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 
 // Of the table with the messages. Change it when the table does.
 const TABLE = '1.2.0-2';
